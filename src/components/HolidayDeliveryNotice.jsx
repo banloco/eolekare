@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 
 /* ─── Pop-up « Info livraison » des fêtes ───
-   Affiché sur les vitrines Bénin et Europe, une fois par visite (sessionStorage),
+   Affiché sur la vitrine Europe uniquement, une fois par visite (sessionStorage),
    uniquement entre START et END (dates locales, incluses). Passé END, il ne
    s'affiche plus : rien à retirer à la main. */
 const START = '2026-12-18';

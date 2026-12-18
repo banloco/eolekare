@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import FloatingFruits from '../components/FloatingFruits';
-import HolidayDeliveryNotice from '../components/HolidayDeliveryNotice';
 import StockNotifyForm from '../components/StockNotifyForm';
 import CommunitySection from '../components/CommunitySection';
 import ReviewsSection from '../components/ReviewsSection';
@@ -658,7 +657,6 @@ export default function BeninPage() {
   return (
     <>
       <PaymentBanner lang={lang} status={payment?.status} reference={payment?.reference} onClose={() => setPayment(null)} />
-      <HolidayDeliveryNotice lang={lang} />
       <Nav lang={lang} setLang={setLang} cartCount={cartCount} onCartOpen={() => setCartOpen(true)} />
       {cartOpen && <CartDrawer lang={lang} cart={cart} onClose={() => setCartOpen(false)} onUpdate={updateQty} onRemove={removeItem} products={products} onAdd={addItem} />}
       <Hero lang={lang} onCartOpen={() => setCartOpen(true)} />
