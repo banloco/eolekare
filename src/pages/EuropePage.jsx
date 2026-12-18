@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import FloatingFruits from '../components/FloatingFruits';
+import HolidayDeliveryNotice from '../components/HolidayDeliveryNotice';
 import StockNotifyForm from '../components/StockNotifyForm';
 import CheckoutPage from './CheckoutPage';
 import CommunitySection from '../components/CommunitySection';
@@ -525,6 +526,7 @@ export default function EuropePage() {
   return (
     <>
       <PaymentBanner lang={lang} status={payment?.status} reference={payment?.reference} onClose={() => setPayment(null)} />
+      <HolidayDeliveryNotice lang={lang} />
       <Nav lang={lang} setLang={setLang} cartCount={cartHook.count} onCartOpen={() => setCartOpen(true)} />
       {cartOpen && (
         <CartDrawer
